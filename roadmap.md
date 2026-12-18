@@ -1,3 +1,3 @@
 - [x] Replace the launch opening with the supplied video and safe skip/fallback handling.
 - [x] Draw the animated road and precisely positioned Fathah on home; preserve PLAY transition.
-- [x] Add alignment preview, remove obsolete public intro files, and verify the flows.
+- [x] Add alignment preview, remove obsolete public intro files, and verify the flows.- [ ] Remove the PLAY countdown; start Fathah's run immediately with Murali chasing briefly, falling back, and returning after collisions.
